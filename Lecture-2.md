@@ -1,0 +1,1 @@
+Got setup with VM's and used them to get familiar with them
