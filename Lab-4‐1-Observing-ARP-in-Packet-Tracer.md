@@ -1,0 +1,1 @@
+We used packet tracer to connect 4 pcs to a switch and then look at the mac address table
